@@ -1,5 +1,3 @@
-# Upcoming Workshops
+# Practitioners
 
-## Practitioners
-
-## Health and AI
+# Health and AI
