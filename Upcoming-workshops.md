@@ -8,7 +8,7 @@ In part two, we will introduce the method of assurance based arguments to suppor
 
 An optional third part (on a separate day), a prototype session, aims to test the current prototype to improve usability for future users. This session will focus on an early software prototype that we have developed to assist companies in organising and communicating their ethical practices. The session will take one-hour and will be led by a facilitator who will take you through scenarios to test and will end with follow up questions on your thoughts.
 
-## Dates
+## Dates
 
 The workshop will take place on Wednesday 8th November 2023, 10:00–15:00.
 
